@@ -1,0 +1,9 @@
+{
+  "IMAGE_SIZE": 224,
+  "CHANNELS": 3,
+  "class_names": [
+    "Normal",
+    "Tuberculosis"
+  ],
+  "threshold": 0.5
+}
